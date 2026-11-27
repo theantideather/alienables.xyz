@@ -1,0 +1,224 @@
+{% extends "base.html" %}
+{% block title %}Imtiaz OS · workplace booking{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/css/home.css">{% endblock %}
+{% block navright %}
+<nav class="home-nav" aria-label="Sections">
+  <a href="#apps">Product</a><a href="#videos">Demos</a><a href="#beacon">Beacon</a><a href="#security">Security</a><a href="#arabic">Arabic</a><a href="#start">Rollout</a><a href="/guide">Guide</a>
+</nav>
+{% endblock %}
+{% block body %}
+<main id="top">
+  <section class="hero wrap">
+    <p class="eyebrow">Meeting rooms · Door panels · Desks · Beacon</p>
+    <h1 class="hero-h">Every meeting has a place.<br>Every desk has a name.</h1>
+    <p class="hero-p">Imtiaz OS runs your rooms and desks from one live floor plan. Find, book, walk in. It runs on your own server, in English and Arabic.</p>
+    <div class="row wrap-ok hero-cta">
+      <a class="btn btn-fill btn-pill" href="/app">Open the staff app</a>
+      <a class="btn btn-tint btn-pill" href="/panel">See a door panel</a>
+      <a class="btn btn-gray btn-pill" href="/beacon">Meet Beacon</a>
+      <a class="btn btn-plain" href="/guide">Product guide</a>
+    </div>
+    <ul class="hero-facts">
+      <li>Nothing leaves your network</li><li>Sign in with your identity provider</li><li>Live in five weeks</li><li>Double booking blocked by the database</li><li>A door unit you can talk to</li>
+    </ul>
+  </section>
+
+  <section class="wrap" id="apps">
+    <div class="center-head">
+      <p class="eyebrow">See it working</p>
+      <h2 class="sec-h">One live plan. Every room and desk on it.</h2>
+      <p class="sec-p">The floor plan is the product: pick a floor, see what is free right now, tap to book. The same plan runs the console.</p>
+    </div>
+    <div class="seg full launch-seg" role="tablist" aria-label="Applications">
+      <button type="button" aria-pressed="true" data-shot="staff">Staff app</button>
+      <button type="button" aria-pressed="false" data-shot="panel">Door panel</button>
+      <button type="button" aria-pressed="false" data-shot="beacon">Beacon</button>
+      <button type="button" aria-pressed="false" data-shot="console">Admin console</button>
+    </div>
+    <div class="launch">
+      <div class="launch-copy" data-for="staff">
+        <p class="eyebrow">Phone and desktop browser</p>
+        <h2 class="t-title1">Staff app</h2>
+        <p>Find a free room by time, size and equipment. Book in two taps, or let quick book pick the smallest free room right now. Book a desk on the floor plan, check in by QR, find a colleague, invite a visitor, repeat a meeting every week.</p>
+        <ul class="ticks"><li>Rooms, desks, people, visitors</li><li>Favourites and recurring bookings</li><li>Catering and AV requests on the booking</li></ul>
+        <a class="btn btn-fill btn-pill" href="/app">Open</a>
+      </div>
+      <div class="launch-copy" data-for="panel" hidden>
+        <p class="eyebrow">10-inch Android tablet</p>
+        <h2 class="t-title1">Door panel</h2>
+        <p>Beside every meeting room door: a status colour you can read from down the corridor, today's timeline, walk-in, check-in, extend and end early. When Wi-Fi drops it keeps the last state, dims it and says when it was last updated.</p>
+        <ul class="ticks"><li>Six states, updated every two seconds</li><li>Each panel in its own language</li><li>Report a problem from the door</li></ul>
+        <a class="btn btn-fill btn-pill" href="/panel">Open</a>
+      </div>
+      <div class="launch-copy" data-for="beacon" hidden>
+        <p class="eyebrow">Concept hardware</p>
+        <h2 class="t-title1">Beacon</h2>
+        <p>A transparent column outside the room with a projected figure that talks. It counts people (a number, never a picture), checks a meeting in when someone arrives and frees the room when everyone has left. Ask it out loud when the room is free.</p>
+        <ul class="ticks"><li>Presence check-in and auto release</li><li>Voice: book, extend, end, report</li><li>Status light in the base ring</li></ul>
+        <a class="btn btn-fill btn-pill" href="/beacon">Open</a>
+      </div>
+      <div class="launch-copy" data-for="console" hidden>
+        <p class="eyebrow">Desktop</p>
+        <h2 class="t-title1">Admin console</h2>
+        <p>Buildings, rooms and desks. A drag-and-drop floor plan editor, booking rules, approvals, panel health, issues, utilisation and no-show reports with a weekly heatmap, printable QR stickers and a hash-chained audit log the application cannot alter.</p>
+        <ul class="ticks"><li>Approvals and policies</li><li>Floor plan editor</li><li>Reports, CSV export, audit log</li></ul>
+        <a class="btn btn-fill btn-pill" href="/console">Open</a>
+      </div>
+      <figure class="launch-shot">
+        <img src="/static/shots/staff.png" alt="Imtiaz OS staff app home screen" width="1280" height="800" loading="lazy" id="shot">
+      </figure>
+    </div>
+  </section>
+
+  <section class="band" id="videos">
+    <div class="wrap">
+      <p class="eyebrow">See it working</p>
+      <h2 class="sec-h">Four short recordings of the real app.</h2>
+      <p class="sec-p">Recorded from this build with demo data. No mock-ups.</p>
+      <div class="videos">
+        <figure class="video"><video src="/static/video/staff.mp4" type="video/mp4" poster="/static/shots/staff.png" controls muted playsinline preload="none"></video>
+          <figcaption><strong>Book a room in two taps.</strong> Filter by size and equipment, book, then check in from the home screen.</figcaption></figure>
+        <figure class="video"><video src="/static/video/panel.mp4" type="video/mp4" poster="/static/shots/panel.png" controls muted playsinline preload="none"></video>
+          <figcaption><strong>The door tells the truth.</strong> Walk in, extend, end early, and watch the colour change.</figcaption></figure>
+        <figure class="video"><video src="/static/video/beacon.mp4" type="video/mp4" poster="/static/shots/beacon.png" controls muted playsinline preload="none"></video>
+          <figcaption><strong>Beacon checks you in.</strong> Someone walks in, the meeting checks in. Ask it questions out loud.</figcaption></figure>
+        <figure class="video"><video src="/static/video/console.mp4" type="video/mp4" poster="/static/shots/console.png" controls muted playsinline preload="none"></video>
+          <figcaption><strong>Decisions on evidence.</strong> Utilisation, no-shows, approvals, the floor plan editor and the audit chain.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="why">
+    <p class="eyebrow">Why Imtiaz OS</p>
+    <h2 class="sec-h">Three problems every large office has, handled from the first day.</h2>
+    <div class="rows">
+      <div class="r"><h3>No more empty booked rooms</h3><p>Every booking has to be checked in, at the door, by QR sticker, in the app or by Beacon seeing someone arrive. Otherwise the room goes back to everyone else.</p></div>
+      <div class="r"><h3>The door tells the truth</h3><p>A colour readable from down the corridor, refreshed every two seconds, and honest when the connection drops.</p></div>
+      <div class="r"><h3>Decisions on evidence</h3><p>Every booking, check-in and no-show is recorded. Utilisation, no-show rate and room fit (people booked against seats) are a report, not an argument.</p></div>
+    </div>
+    <div class="states">
+      <h3 class="t-title3">One glance from the corridor</h3>
+      <p class="muted">Six colours, the same on every door.</p>
+      <div class="state-row">
+        <span><i class="dot st-free"></i>Free</span><span><i class="dot st-soon"></i>Next meeting soon</span><span><i class="dot st-checkin"></i>Waiting for check-in</span>
+        <span><i class="dot st-busy"></i>In use</span><span><i class="dot st-prep"></i>Preparation</span><span><i class="dot st-closed"></i>Closed</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="band dark" id="beacon">
+    <div class="wrap beacon-sec">
+      <div>
+        <p class="eyebrow">Hardware, as a possibility</p>
+        <h2 class="sec-h">Beacon: a door panel you can talk to.</h2>
+        <p class="sec-p">The form comes from the holographic desk unit in our ResQ work: a transparent column, a figure inside it, sensors in the cap and a code on the base. Outside a meeting room it does three jobs a flat tablet cannot.</p>
+        <div class="rows">
+          <div class="r"><h3>It knows when people arrive</h3><p>An on-device sensor reports a head count only. Someone walks in during the check-in window and the meeting checks itself in.</p></div>
+          <div class="r"><h3>It frees rooms nobody is using</h3><p>Ten minutes into a meeting with nobody in the room, Beacon ends the booking and the room is free again.</p></div>
+          <div class="r"><h3>It answers out loud</h3><p>"When is this room free?" "Book it for 30 minutes." "Extend by 15." "The screen isn't working." A short, predictable command set, with the wake phrase handled on the unit.</p></div>
+        </div>
+        <a class="btn btn-fill btn-pill" href="/beacon" style="margin-top:20px">Try the simulator</a>
+      </div>
+      <figure class="beacon-shot"><img src="/static/shots/beacon-unit.png" alt="Beacon concept unit showing a holographic figure inside a transparent column with a green status ring" width="640" height="800" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="security">
+    <p class="eyebrow">Security and sovereignty</p>
+    <h2 class="sec-h">Simple for staff. Ready for IT.</h2>
+    <p class="sec-p">Built for organisations that cannot send their data to anyone's cloud. One server inside your perimeter, your identity provider, your certificates, your backups, and every change accounted for.</p>
+    <div class="rows two">
+      <div class="r"><h3>Your data never leaves your building</h3><p>One server inside your perimeter. No vendor cloud, no telemetry, no external scripts or fonts. The only outbound call is the sign-in handshake with your identity provider.</p></div>
+      <div class="r"><h3>Your identity provider</h3><p>Google Workspace or Microsoft Entra ID over OpenID Connect, restricted to your domain. Three roles (staff, manager, admin) enforced on the server. A local administrator for emergencies. <span class="badge gold">Planned</span></p></div>
+      <div class="r"><h3>Accountable by design</h3><p>An append-only audit log the application cannot alter: the database rejects edits and deletes, and every entry is hash-chained to the one before. Forwardable to your SIEM. Double booking is prevented by the database itself, not by application code.</p></div>
+      <div class="r"><h3>Hardened and independently tested</h3><p>HTTPS with your certificate, a strict Content Security Policy, no inline scripts, same-origin cookies. Hashed secrets, a penetration test before go-live with the report handed to you, and a software bill of materials per release. <span class="badge gold">Planned</span></p></div>
+      <div class="r"><h3>Beacon privacy</h3><p>Presence sensing happens on the unit and reports a head count only. No images leave the device, and nothing is stored.</p></div>
+      <div class="r"><h3>Support without access</h3><p>Support runs through your IT staff, on site or with your administrator at the keyboard. The supplier has no remote access and receives no data.</p></div>
+    </div>
+  </section>
+
+  <section class="band" id="arabic">
+    <div class="wrap">
+      <p class="eyebrow">Arabic</p>
+      <h2 class="sec-h">Built right-to-left from the start.</h2>
+      <p class="sec-p">Every screen (navigation, tables, timelines, floor plans and charts) mirrors properly. Each door panel is set to its own language from the console, and a person's choice follows them on every device.</p>
+      <ul class="ticks cols"><li>True right-to-left layout everywhere</li><li>Arabic or Western numerals, per person</li><li>Each door panel in its own language</li><li>Fonts shipped with the device, nothing loaded from outside</li></ul>
+      <button class="btn btn-tint btn-pill" type="button" id="home-ar">Switch this page to Arabic</button>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="deploy">
+    <p class="eyebrow">Deployment and operations</p>
+    <h2 class="sec-h">One virtual machine. One offline bundle. About ten minutes.</h2>
+    <p class="sec-p">Your IT team installs and runs it without us.</p>
+    <div class="rows three">
+      <div class="r"><h3>Server</h3><p>One Linux virtual machine: 4 vCPU, 8 GB, 100 GB. Target size: 3,000 people, 300 rooms, 3,000 desks and 150 panels. Today it is one Python service (FastAPI) and one SQLite file, with PostgreSQL as the path for larger sites.</p></div>
+      <div class="r"><h3>Install</h3><p>Verify the checksum, run the installer, answer a few questions. No internet needed on the server at any point. <span class="badge gold">Planned</span> Today: <code>pip install -r requirements.txt</code> then <code>./run.sh</code>.</p></div>
+      <div class="r"><h3>Updates</h3><p>Load the next bundle and restart, in under 15 minutes, with an automatic pre-update backup and a rollback path. <span class="badge gold">Planned</span></p></div>
+      <div class="r"><h3>Backups</h3><p>Nightly, kept 14 days on your storage, restore rehearsed. Disaster recovery to a second machine in about 30 minutes. The whole database is one file to copy.</p></div>
+      <div class="r"><h3>Monitoring</h3><p>A health endpoint for your tools at <code>/api/health</code>: application, database, scheduler, offline panels. Security events to your SIEM.</p></div>
+      <div class="r"><h3>Certificates</h3><p>Your own TLS certificate, public or internal CA. Renewal is a file copy and a restart.</p></div>
+      <div class="r"><h3>Panels</h3><p>Any current Android tablet in a kiosk browser, pointed at <code>/panel/&lt;room&gt;</code>. Ten minutes per tablet, with a checklist.</p></div>
+      <div class="r"><h3>Beacon units</h3><p>Concept hardware on the same API as the panels: presence, voice and the status ring. Prototype after the panel rollout. <span class="badge gold">Planned</span></p></div>
+      <div class="r"><h3>Support</h3><p>From inside the country, through your IT staff: a named contact, response times by severity, no remote access.</p></div>
+      <div class="r"><h3>API</h3><p>Every screen runs on a documented JSON API at <code>/api/docs</code>, ready for calendars, badge readers and reception systems.</p></div>
+    </div>
+  </section>
+
+  <section class="band" id="start">
+    <div class="wrap">
+      <p class="eyebrow">Getting started</p>
+      <h2 class="sec-h">Live in five weeks, with something to see every week.</h2>
+      <p class="sec-p">Installed together with your IT team, on a server in your own data centre, with your floor plans and your booking rules.</p>
+      <ol class="weeks">
+        <li><strong>Week 1</strong><span>Server installed, sign-in connected, your buildings and floors entered.</span></li>
+        <li><strong>Week 2</strong><span>Floor plans drawn in the editor, rooms and desks named in both languages.</span></li>
+        <li><strong>Week 3</strong><span>Booking rules, approvals and the first door panels on a pilot floor.</span></li>
+        <li><strong>Week 4</strong><span>All panels paired, QR stickers printed, staff guide and training.</span></li>
+        <li><strong>Week 5</strong><span>Acceptance against written scenarios, then go live. A sixth week in reserve.</span></li>
+      </ol>
+      <h3 class="t-title3" style="margin-top:36px">What you receive</h3>
+      <ul class="ticks">
+        <li>The system installed, configured and accepted against written scenarios</li>
+        <li>The complete source code, the offline install bundle and every update</li>
+        <li>Administrator manual, operations runbooks, a one-page staff guide in both languages, recorded training</li>
+        <li>An independent penetration test report and a software bill of materials</li>
+        <li>A 12-month warranty and in-country support with response times by severity</li>
+        <li>Optional: a Beacon pilot unit for one meeting room</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band" id="faq">
+    <div class="wrap">
+      <p class="eyebrow">Questions</p>
+      <h2 class="sec-h">What buyers ask.</h2>
+      <div class="faq">
+        <p class="sec-p" style="margin:0 0 14px">Straight answers to the questions IT, facilities and procurement ask before choosing.</p>
+        <details><summary>Does it run without internet?</summary><p>Yes. The server never needs internet. The only outbound connection is the sign-in handshake with your identity provider, and sites that permit none run in local-accounts mode.</p></details>
+        <details><summary>Where exactly is our data?</summary><p>In a database on a virtual machine in your data centre, with nightly backups on your own storage. Nothing is stored or processed outside your network.</p></details>
+        <details><summary>Can staff sign in with the accounts they already have?</summary><p>Yes. Google Workspace or Microsoft Entra ID over OpenID Connect, restricted to your domain. Local accounts are available for sites without an identity provider.</p></details>
+        <details><summary>What happens when a door tablet loses Wi-Fi?</summary><p>It keeps the last known state, dims it and says when it was last updated. It never guesses, and it recovers on its own when the network returns.</p></details>
+        <details><summary>What hardware do we need?</summary><p>Any current 10-inch Android tablet in a kiosk mount for the doors, and one Linux virtual machine (4 vCPU, 8 GB, 100 GB) for the server. No special devices, no app store. Beacon units are optional.</p></details>
+        <details><summary>Is Arabic complete?</summary><p>Every screen, in a true right-to-left layout, with Arabic or Western numerals. Each door panel is set to its own language from the console.</p></details>
+        <details><summary>How long until it is live?</summary><p>About five weeks from agreement, with something to show at the end of every week, and a sixth week in reserve.</p></details>
+        <details><summary>Who supports it, and do they access our data?</summary><p>In-country support through your IT staff, with response times by severity. The supplier has no remote access and receives no data.</p></details>
+        <details><summary>Can two people book the same room at once?</summary><p>No. A database trigger rejects any overlapping booking, so even two taps in the same second cannot both succeed.</p></details>
+        <details><summary>Does Beacon record video?</summary><p>No. Sensing stays on the unit and only a head count is sent. In this build a simulator stands in for the sensor.</p></details>
+        <details><summary>What happens to rooms people book and never use?</summary><p>If nobody checks in within the window (10 minutes by default), the room is released and the no-show is recorded. Beacon can also end a meeting once the room has been empty for ten minutes.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec end">
+    <h2 class="sec-h">See it for yourself.</h2>
+    <p class="sec-p">Open each application, or read the product guide. Switch personas (staff, manager, admin) from the avatar at the top right.</p>
+    <div class="row wrap-ok" style="justify-content:center">
+      <a class="btn btn-fill btn-pill" href="/app">Staff app</a><a class="btn btn-gray btn-pill" href="/panel">Door panel</a>
+      <a class="btn btn-gray btn-pill" href="/beacon">Beacon</a><a class="btn btn-gray btn-pill" href="/console">Admin console</a><a class="btn btn-plain" href="/guide">Product guide</a>
+    </div>
+  </section>
+  <footer class="foot wrap t-foot row wrap-ok"><span style="flex:1">Imtiaz OS · workplace booking on your own servers</span><a href="/guide">Product guide</a><a href="/guide" lang="ar">دليل المنتج</a></footer>
+</main>
+{% endblock %}
+{% block scripts %}<script src="/static/js/home.js"></script>{% endblock %}

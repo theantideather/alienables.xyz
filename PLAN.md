@@ -3,6 +3,11 @@
 ## Where we are (2026-10-15)
 Phase 0 in progress. CV and handles received and logged (46 claims in facts/claims.md). Phase 1 approved. Phase 2 site built and tested locally (Lighthouse 100 x4), waiting on domain purchase and Cloudflare setup (DEPLOY.md). Decided: dromgurram.com, all work public, validation claims held. Open: registration status, Forbes video link, remaining numbers, photos.
 
+## Side project: Imtiaz OS (2026-11-27)
+Separate from the search presence work. Rebuild of the Majlis workplace booking product as "Imtiaz OS" in `imtiaz-os/` (FastAPI + SQLite + plain JS, Apple-style UI, Oman army and royal palette, Beacon holographic door unit concept from the ResQ desk unit). 9 tests pass, 4 demo videos recorded.
+- [ ] Om: review the app and videos, pick which "Planned" items come next (OIDC sign-in first)
+- [ ] Decide whether Imtiaz OS moves to its own repository
+
 ## Phase 0: Interview
 - [x] Create CLAUDE.md, PLAN.md, facts/profile.md, facts/claims.md
 - [x] Identity: graduation year (BDS 2026), name spelling
