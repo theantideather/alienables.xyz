@@ -15,7 +15,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from fastapi import Depends, FastAPI, HTTPException, Request
-from fastapi.responses import HTMLResponse, JSONResponse, Response
+from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, Response
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 from pydantic import BaseModel, Field
@@ -204,7 +204,6 @@ def own_booking(c, bid: int, user: dict) -> dict:
 # --------------------------------------------------------------------------- pages
 
 PAGES = {
-    "/": "home.html",
     "/app": "staff.html",
     "/panel": "panel_pick.html",
     "/console": "console.html",
@@ -221,6 +220,34 @@ def page(name: str):
 
 for path, tpl in PAGES.items():
     app.add_api_route(path, page(tpl), methods=["GET"], response_class=HTMLResponse, include_in_schema=False)
+
+
+DIST = HERE.parent / "dist"
+
+
+def _ensure_showcase() -> None:
+    if not (DIST / "index.html").exists():
+        import runpy
+        runpy.run_path(str(HERE.parent / "showcase" / "build.py"))
+
+
+_ensure_showcase()
+app.mount("/media", StaticFiles(directory=DIST / "media"), name="media")
+
+
+@app.get("/", include_in_schema=False)
+async def showcase():
+    return FileResponse(DIST / "index.html")
+
+
+@app.get("/showcase.css", include_in_schema=False)
+async def showcase_css():
+    return FileResponse(DIST / "showcase.css", media_type="text/css")
+
+
+@app.get("/showcase.js", include_in_schema=False)
+async def showcase_js():
+    return FileResponse(DIST / "showcase.js", media_type="text/javascript")
 
 
 @app.get("/panel/{room_id}", response_class=HTMLResponse, include_in_schema=False)

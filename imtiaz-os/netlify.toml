@@ -1,0 +1,4 @@
+# Netlify: deploy the static showcase. Base directory: imtiaz-os
+[build]
+  command = "python3 showcase/build.py"
+  publish = "dist"

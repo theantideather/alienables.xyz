@@ -16,13 +16,17 @@ The demo database seeds itself on first start (3 floors, 19 rooms, 72 desks, 10 
 
 | URL | What |
 |---|---|
-| `/` | Product page with demo videos |
+| `/` | Showcase: every device, panel states, demo videos (built from `showcase/`) |
 | `/app` | Staff app: home, rooms, desks, people, bookings, visitors |
 | `/panel`, `/panel/<room>` | Door panel for a 10-inch landscape tablet |
 | `/beacon`, `/beacon/<room>` | Beacon holographic door unit (concept) simulator |
 | `/console` | Admin console |
 | `/guide` | Product guide |
 | `/api/docs` | API reference |
+
+## Showcase site
+
+`python3 showcase/build.py` builds `dist/`, a static site with the device showcase, screenshots and videos. It deploys to Netlify as is (`netlify.toml`, base directory `imtiaz-os`) or to any static host. The app serves the same page at `/` and adds links into the live app. Tested at iPad Pro 13-inch (1032 x 1376 and 1376 x 1032), phone and desktop widths.
 
 ## Stack
 

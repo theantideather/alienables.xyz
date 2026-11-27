@@ -5,6 +5,8 @@ Phase 0 in progress. CV and handles received and logged (46 claims in facts/clai
 
 ## Side project: Imtiaz OS (2026-11-27)
 Separate from the search presence work. Rebuild of the Majlis workplace booking product as "Imtiaz OS" in `imtiaz-os/` (FastAPI + SQLite + plain JS, Apple-style UI, Oman army and royal palette, Beacon holographic door unit concept from the ResQ desk unit). 9 tests pass, 4 demo videos recorded.
+- [x] Showcase page published (private claude.ai page): https://claude.ai/artifact/A3qpWppXPPiJ541szF9emZ
+- [ ] Om: add a Netlify token in the environment's network secrets, then deploy `imtiaz-os/dist`
 - [ ] Om: review the app and videos, pick which "Planned" items come next (OIDC sign-in first)
 - [ ] Decide whether Imtiaz OS moves to its own repository
 

@@ -1,6 +1,6 @@
 /* Imtiaz OS design system. Apple Human Interface Guidelines, applied to the web.
-   Palette: Royal Army of Oman field colours (desert sand, olive, khaki) with royal
-   accents (Omani royal maroon and gold). Room states use the Omani flag's red and green.
+   Palette: Royal Army of Oman field colours (sand, olive, khaki) with royal accents
+   (maroon and gold), all desaturated so the interface stays calm.
    System fonts only: nothing loads from outside the server. */
 
 :root {
@@ -8,23 +8,23 @@
   --font-round: ui-rounded, "SF Pro Rounded", var(--font);
   --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 
-  --bg: #f3eee4;            /* desert sand, grouped background */
-  --bg2: #fffdf8;           /* parchment, cells and cards (never pure white) */
-  --bg3: #ebe3d3;
-  --fill: rgba(110,90,55,.14);
-  --fill2: rgba(110,90,55,.08);
-  --label: #1d1a16;
-  --label2: rgba(58,48,32,.66);
-  --label3: rgba(58,48,32,.32);
-  --sep: rgba(95,75,40,.2);
-  --material: rgba(246,241,231,.8);
-  --tint: #8a1538;          /* royal maroon */
-  --tint-soft: rgba(138,21,56,.1);
-  --gold: #b8862b; --gold-ink: #7d5a14;
-  --olive: #556b2f; --khaki: #8b7d5c;
+  --bg: #f5f3ee;            /* desert sand, grouped background */
+  --bg2: #fcfbf8;           /* parchment, cells and cards (never pure white) */
+  --bg3: #ece8df;
+  --fill: rgba(90,78,60,.1);
+  --fill2: rgba(90,78,60,.06);
+  --label: #1f1d1a;
+  --label2: rgba(45,40,32,.62);
+  --label3: rgba(45,40,32,.3);
+  --sep: rgba(70,60,45,.14);
+  --material: rgba(247,245,240,.82);
+  --tint: #7c3a4a;          /* royal maroon */
+  --tint-soft: rgba(124,58,74,.08);
+  --gold: #a8874d; --gold-ink: #7a6034;
+  --olive: #66704f; --khaki: #8d8471;
 
-  --green: #1f8a4c; --yellow: #d4a017; --orange: #d9730d; --red: #c8102e;
-  --indigo: #3b4a8c; --purple: #6a3d9a; --teal: #2f7f7a; --gray: #8b8270; --pink: #a8326e;
+  --green: #4f7d5f; --yellow: #c4a34f; --orange: #c07a3a; --red: #a5474f;
+  --indigo: #55618f; --purple: #6c5a86; --teal: #4f7f7b; --gray: #8d877b; --pink: #9a5a74;
 
   --s-free: var(--green); --s-soon: var(--yellow); --s-checkin: var(--orange);
   --s-busy: var(--red); --s-prep: var(--purple); --s-closed: var(--gray);
@@ -36,27 +36,27 @@
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #12100c; --bg2: #1e1a14; --bg3: #2a251d;
-    --fill: rgba(170,150,110,.2); --fill2: rgba(170,150,110,.12);
-    --label: #f5efe3; --label2: rgba(240,230,210,.62); --label3: rgba(240,230,210,.3);
-    --sep: rgba(170,150,110,.28); --material: rgba(28,24,18,.78);
-    --tint: #e0607e; --tint-soft: rgba(224,96,126,.18);
-    --gold: #e2b65a; --gold-ink: #e2b65a; --olive: #8fa65a; --khaki: #b3a57f;
-    --green: #3fbf74; --yellow: #f0c43c; --orange: #f08c2e; --red: #ef4458;
-    --indigo: #7d8fe0; --purple: #a77bd8; --teal: #4fb3ac; --gray: #a39a86; --pink: #d65c98;
+    --bg: #141311; --bg2: #1d1b18; --bg3: #282521;
+    --fill: rgba(200,185,160,.14); --fill2: rgba(200,185,160,.08);
+    --label: #f2eee6; --label2: rgba(235,228,215,.6); --label3: rgba(235,228,215,.28);
+    --sep: rgba(200,185,160,.16); --material: rgba(24,22,19,.8);
+    --tint: #c88a99; --tint-soft: rgba(200,138,153,.14);
+    --gold: #c9ab70; --gold-ink: #c9ab70; --olive: #9aa57c; --khaki: #b0a68f;
+    --green: #78a887; --yellow: #d6bb6e; --orange: #d4995e; --red: #c9727a;
+    --indigo: #8f9ac4; --purple: #a393bf; --teal: #7fb0ab; --gray: #a39d90; --pink: #c48aa2;
     --pop: 0 8px 40px rgba(0,0,0,.5), 0 0 0 .5px rgba(255,240,210,.08);
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #12100c; --bg2: #1e1a14; --bg3: #2a251d;
-  --fill: rgba(170,150,110,.2); --fill2: rgba(170,150,110,.12);
-  --label: #f5efe3; --label2: rgba(240,230,210,.62); --label3: rgba(240,230,210,.3);
-  --sep: rgba(170,150,110,.28); --material: rgba(28,24,18,.78);
-  --tint: #e0607e; --tint-soft: rgba(224,96,126,.18);
-  --gold: #e2b65a; --gold-ink: #e2b65a; --olive: #8fa65a; --khaki: #b3a57f;
-  --green: #3fbf74; --yellow: #f0c43c; --orange: #f08c2e; --red: #ef4458;
-  --indigo: #7d8fe0; --purple: #a77bd8; --teal: #4fb3ac; --gray: #a39a86; --pink: #d65c98;
+  --bg: #141311; --bg2: #1d1b18; --bg3: #282521;
+  --fill: rgba(200,185,160,.14); --fill2: rgba(200,185,160,.08);
+  --label: #f2eee6; --label2: rgba(235,228,215,.6); --label3: rgba(235,228,215,.28);
+  --sep: rgba(200,185,160,.16); --material: rgba(24,22,19,.8);
+  --tint: #c88a99; --tint-soft: rgba(200,138,153,.14);
+  --gold: #c9ab70; --gold-ink: #c9ab70; --olive: #9aa57c; --khaki: #b0a68f;
+  --green: #78a887; --yellow: #d6bb6e; --orange: #d4995e; --red: #c9727a;
+  --indigo: #8f9ac4; --purple: #a393bf; --teal: #7fb0ab; --gray: #a39d90; --pink: #c48aa2;
   --pop: 0 8px 40px rgba(0,0,0,.5), 0 0 0 .5px rgba(255,240,210,.08);
   color-scheme: dark;
 }
@@ -127,7 +127,7 @@ button.cell:active, a.cell:active { background: var(--fill2); }
 .cell-val { color: var(--label2); white-space: nowrap; }
 .chev { width: 8px; height: 13px; color: var(--label3); flex: none; }
 [dir="rtl"] .chev { transform: scaleX(-1); }
-.icon-tile { width: 30px; height: 30px; border-radius: 7px; display: grid; place-items: center; color: #fff; flex: none; }
+.icon-tile { width: 30px; height: 30px; border-radius: 8px; display: grid; place-items: center; color: #fff; flex: none; opacity: .92; }
 .icon-tile svg { width: 18px; height: 18px; }
 
 /* ---------- buttons */
@@ -143,7 +143,7 @@ button.cell:active, a.cell:active { background: var(--fill2); }
 .btn-tint { background: var(--tint-soft); color: var(--tint); }
 .btn-gray { background: var(--fill); color: var(--label); }
 .btn-plain { background: none; color: var(--tint); padding: 0 8px; font-weight: 400; }
-.btn-danger { background: rgba(200,16,46,.1); color: var(--red); }
+.btn-danger { background: rgba(165,71,79,.1); color: var(--red); }
 .btn-sm { height: 32px; padding: 0 14px; font-size: 15px; border-radius: 999px; }
 .btn-xs { height: 28px; padding: 0 12px; font-size: 13px; border-radius: 999px; }
 .btn-block { width: 100%; }
@@ -165,14 +165,14 @@ button.cell:active, a.cell:active { background: var(--fill2); }
   display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px; border-radius: 999px;
   background: var(--fill); border: 0; font-size: 15px; cursor: pointer;
 }
-.chip[aria-pressed="true"] { background: var(--tint); color: #fff; }
+.chip[aria-pressed="true"] { background: var(--tint-soft); color: var(--tint); box-shadow: inset 0 0 0 1px var(--tint); }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .badge { display: inline-flex; align-items: center; height: 20px; padding: 0 7px; border-radius: 6px; font-size: 12px; font-weight: 600; background: var(--fill); color: var(--label2); }
 .badge.tint { background: var(--tint-soft); color: var(--tint); }
-.badge.green { background: rgba(31,138,76,.13); color: #17663a; }
-.badge.orange { background: rgba(217,115,13,.14); color: #9a4d00; }
-.badge.red { background: rgba(200,16,46,.11); color: #a10d25; }
-.badge.purple { background: rgba(106,61,154,.13); color: #5b2d82; }
+.badge.green { background: rgba(79,125,95,.12); color: #3d654b; }
+.badge.orange { background: rgba(192,122,58,.13); color: #8a5525; }
+.badge.red { background: rgba(165,71,79,.11); color: #8c3a44; }
+.badge.purple { background: rgba(108,90,134,.13); color: #574a72; }
 .badge.gold { background: rgba(184,134,43,.16); color: var(--gold-ink); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .badge.green { color: var(--green);} :root:not([data-theme="light"]) .badge.orange{color:var(--orange);} :root:not([data-theme="light"]) .badge.red{color:var(--red);} :root:not([data-theme="light"]) .badge.purple{color:var(--purple);} }
 .dot { width: 10px; height: 10px; border-radius: 50%; flex: none; display: inline-block; }
@@ -219,12 +219,12 @@ button.cell:active, a.cell:active { background: var(--fill2); }
 @media (min-width: 900px) {
   .sidebar { display: block; width: 250px; flex: none; padding: 14px 10px; border-inline-end: .5px solid var(--sep); background: var(--bg); position: sticky; top: 52px; height: calc(100dvh - 52px); overflow: auto; }
   .sidebar a { display: flex; align-items: center; gap: 10px; height: 36px; padding: 0 10px; border-radius: 8px; color: var(--label); font-size: 15px; }
-  .sidebar a[aria-current="page"] { background: var(--tint); color: #fff; }
-  .sidebar a[aria-current="page"] svg { color: #fff; }
-  .sidebar svg { width: 20px; height: 20px; color: var(--tint); flex: none; }
+  .sidebar a[aria-current="page"] { background: var(--tint-soft); color: var(--tint); font-weight: 600; }
+  .sidebar a[aria-current="page"] svg { color: var(--tint); }
+  .sidebar svg { width: 20px; height: 20px; color: var(--label2); flex: none; }
   .sidebar .sb-title { font-size: 12px; font-weight: 600; color: var(--label2); padding: 14px 10px 6px; text-transform: uppercase; }
   .sidebar .count { margin-inline-start: auto; font-size: 13px; color: var(--label2); font-variant-numeric: tabular-nums; }
-  .sidebar a[aria-current="page"] .count { color: rgba(255,255,255,.8); }
+  .sidebar a[aria-current="page"] .count { color: var(--tint); }
 }
 .main { flex: 1; min-width: 0; padding-bottom: 100px; }
 @media (min-width: 900px) { .main { padding-bottom: 40px; } }
@@ -268,7 +268,7 @@ button.cell:active, a.cell:active { background: var(--fill2); }
 .plan { width: 100%; height: auto; display: block; user-select: none; touch-action: manipulation; }
 .plan .outline { fill: var(--bg3); stroke: var(--sep); stroke-width: 2; }
 .plan .corridor { fill: none; stroke: var(--sep); stroke-width: 1; stroke-dasharray: 4 6; }
-.plan .room rect { fill: color-mix(in srgb, var(--st) 16%, var(--bg2)); stroke: var(--st); stroke-width: 2; rx: 12; transition: fill .3s; }
+.plan .room rect { fill: color-mix(in srgb, var(--st) 11%, var(--bg2)); stroke: color-mix(in srgb, var(--st) 70%, var(--bg2)); stroke-width: 1.5; rx: 12; transition: fill .3s; }
 .plan .room { cursor: pointer; }
 .plan .room:hover rect, .plan .room:focus rect { fill: color-mix(in srgb, var(--st) 28%, var(--bg2)); outline: none; }
 .plan .room.sel rect { stroke-width: 4; }
@@ -277,7 +277,7 @@ button.cell:active, a.cell:active { background: var(--fill2); }
 .plan .rname { font-size: 15px; font-weight: 600; }
 .plan .rmeta { font-size: 12px; fill: var(--label2); }
 .plan .desk { cursor: pointer; }
-.plan .desk rect { rx: 7; fill: var(--bg2); stroke: var(--green); stroke-width: 2; }
+.plan .desk rect { rx: 7; fill: var(--bg2); stroke: var(--green); stroke-width: 1.5; }
 .plan .desk.taken rect { fill: var(--fill); stroke: var(--label3); }
 .plan .desk.mine rect { fill: var(--tint); stroke: var(--tint); }
 .plan .desk.sel rect { stroke: var(--tint); stroke-width: 4; }
