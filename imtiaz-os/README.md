@@ -5,7 +5,6 @@ Workplace booking for meeting rooms, desks, door panels and Beacon units, on you
 ## Run it
 
 ```bash
-cd imtiaz-os
 pip install -r requirements.txt
 ./run.sh            # http://localhost:8000
 ./run.sh --reset    # wipe and reseed the demo data
@@ -26,7 +25,7 @@ The demo database seeds itself on first start (3 floors, 19 rooms, 72 desks, 10 
 
 ## Showcase site
 
-`python3 showcase/build.py` builds `dist/`, a static site with the device showcase, screenshots and videos. It deploys to Netlify as is (`netlify.toml`, base directory `imtiaz-os`) or to any static host. The app serves the same page at `/` and adds links into the live app. Tested at iPad Pro 13-inch (1032 x 1376 and 1376 x 1032), phone and desktop widths.
+`python3 showcase/build.py` builds `dist/`, a static site with the device showcase, screenshots and videos. It deploys to Netlify as is: import this repo in Netlify and it reads `netlify.toml` (build `python3 showcase/build.py`, publish `dist`). Any static host works too. The app serves the same page at `/` and adds links into the live app. Tested at iPad Pro 13-inch (1032 x 1376 and 1376 x 1032), phone and desktop widths.
 
 ## Stack
 
